@@ -1,0 +1,61 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/felipe/projects/infnet/2026.2/Felipe_Castro_Sotto_Mayor_DR3_AT/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/felipe/projects/infnet/2026.2/Felipe_Castro_Sotto_Mayor_DR3_AT
+configfile: pytest.ini
+testpaths: tests
+plugins: typeguard-4.7.0, platformdirs-4.14.10, langsmith-0.16.10, anyio-4.16.0
+collecting ... collected 50 items
+
+tests/test_agent.py::test_agent_reasons_acts_and_observes PASSED         [  2%]
+tests/test_agent.py::test_agent_remembers_previous_messages PASSED       [  4%]
+tests/test_agent.py::test_sessions_have_isolated_memory PASSED           [  6%]
+tests/test_agent.py::test_clear_history_forgets_conversation PASSED      [  8%]
+tests/test_agent.py::test_agent_recovers_from_invalid_format PASSED      [ 10%]
+tests/test_agent.py::test_agent_observes_tool_errors PASSED              [ 12%]
+tests/test_agent.py::test_agent_converts_ollama_errors PASSED            [ 14%]
+tests/test_agent.py::test_agent_rejects_empty_question PASSED            [ 16%]
+tests/test_api.py::test_home PASSED                                      [ 18%]
+tests/test_api.py::test_match_summary PASSED                             [ 20%]
+tests/test_api.py::test_player_profile_without_analysis PASSED           [ 22%]
+tests/test_api.py::test_player_profile_with_analysis PASSED              [ 24%]
+tests/test_api.py::test_match_narrative PASSED                           [ 26%]
+tests/test_api.py::test_match_events_filters PASSED                      [ 28%]
+tests/test_api.py::test_compare_players PASSED                           [ 30%]
+tests/test_api.py::test_invalid_inputs_return_422[/match_summary-payload0] PASSED [ 32%]
+tests/test_api.py::test_invalid_inputs_return_422[/player_profile-payload1] PASSED [ 34%]
+tests/test_api.py::test_invalid_inputs_return_422[/match_narrative-payload2] PASSED [ 36%]
+tests/test_api.py::test_invalid_inputs_return_422[/match_events-payload3] PASSED [ 38%]
+tests/test_api.py::test_invalid_inputs_return_422[/player_profile-payload4] PASSED [ 40%]
+tests/test_api.py::test_unknown_match_returns_404 PASSED                 [ 42%]
+tests/test_api.py::test_unknown_player_returns_suggestions PASSED        [ 44%]
+tests/test_api.py::test_llm_errors_are_converted[error0-503] PASSED      [ 46%]
+tests/test_api.py::test_llm_errors_are_converted[error1-500] PASSED      [ 48%]
+tests/test_api.py::test_llm_errors_are_converted[error2-504] PASSED      [ 50%]
+tests/test_stats.py::test_score_counts_own_goals PASSED                  [ 52%]
+tests/test_stats.py::test_main_events_include_goal_with_assist_own_goal_card_and_substitution PASSED [ 54%]
+tests/test_stats.py::test_events_filter_by_type_player_and_period PASSED [ 56%]
+tests/test_stats.py::test_minutes_played_consider_substitution_and_sending_off PASSED [ 58%]
+tests/test_stats.py::test_find_player_accepts_partial_names_without_accents[joao silva] PASSED [ 60%]
+tests/test_stats.py::test_find_player_accepts_partial_names_without_accents[Jo\xe3o] PASSED [ 62%]
+tests/test_stats.py::test_find_player_accepts_partial_names_without_accents[SILVA] PASSED [ 64%]
+tests/test_stats.py::test_find_player_accepts_partial_names_without_accents[Joao] PASSED [ 66%]
+tests/test_stats.py::test_find_player_suggests_similar_names PASSED      [ 68%]
+tests/test_stats.py::test_player_profile_stats PASSED                    [ 70%]
+tests/test_stats.py::test_player_profile_by_period PASSED                [ 72%]
+tests/test_stats.py::test_rank_players PASSED                            [ 74%]
+tests/test_stats.py::test_rank_players_rejects_unknown_stat PASSED       [ 76%]
+tests/test_stats.py::test_compare_players_treats_fouls_as_lower_is_better PASSED [ 78%]
+tests/test_tools.py::test_informacoes_partida_lists_score_and_goals PASSED [ 80%]
+tests/test_tools.py::test_consultar_eventos_by_type PASSED               [ 82%]
+tests/test_tools.py::test_consultar_eventos_by_player_and_period PASSED  [ 84%]
+tests/test_tools.py::test_ranking_jogadores_by_period PASSED             [ 86%]
+tests/test_tools.py::test_perfil_jogador PASSED                          [ 88%]
+tests/test_tools.py::test_comparar_jogadores PASSED                      [ 90%]
+tests/test_tools.py::test_tools_return_errors_as_observations[ranking_jogadores-chutes-Estat\xedstica inv\xe1lida] PASSED [ 92%]
+tests/test_tools.py::test_tools_return_errors_as_observations[ranking_jogadores-passes; terceiro-Per\xedodo inv\xe1lido] PASSED [ 94%]
+tests/test_tools.py::test_tools_return_errors_as_observations[consultar_eventos-escanteio-Tipo de evento inv\xe1lido] PASSED [ 96%]
+tests/test_tools.py::test_tools_return_errors_as_observations[perfil_jogador-Ronaldo-n\xe3o participou desta partida] PASSED [ 98%]
+tests/test_tools.py::test_tools_return_errors_as_observations[perfil_jogador--Informe o nome do jogador] PASSED [100%]
+
+============================== 50 passed in 0.39s ==============================
