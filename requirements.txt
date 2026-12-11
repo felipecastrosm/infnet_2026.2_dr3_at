@@ -1,4 +1,9 @@
 statsbombpy==1.22.0
 pandas==3.1.2
 requests==2.34.2
+langchain-core==1.9.2
+langchain-ollama==1.2.0
+ollama==0.6.5
+httpx==0.29.0
+python-dotenv==1.2.4
 pytest==9.2.0
