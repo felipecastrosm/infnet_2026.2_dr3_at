@@ -1,3 +1,4 @@
 statsbombpy==1.22.0
 pandas==3.1.2
 requests==2.34.2
+pytest==9.2.0
