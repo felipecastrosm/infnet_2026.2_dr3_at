@@ -1,7 +1,8 @@
 import pandas as pd
 import pytest
+from langchain_core.globals import set_llm_cache
 
-from src import data
+from src import agent, data, tools
 
 LINEUP_A = ["João Silva", "Pedro Souza", "Lucas Lima"]
 LINEUP_B = ["André Costa", "Bruno Rocha", "Carlos Melo"]
@@ -54,4 +55,10 @@ def events():
 def offline_events(monkeypatch):
     fake = build_events()
     monkeypatch.setattr(data, "load_events", lambda match_id: fake)
+    monkeypatch.setattr(tools, "load_events", lambda match_id: fake)
+    monkeypatch.setattr(agent, "load_events", lambda match_id: fake)
 
+
+@pytest.fixture(autouse=True)
+def without_llm_cache():
+    set_llm_cache(None)
