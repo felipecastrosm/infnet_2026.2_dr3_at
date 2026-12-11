@@ -1,6 +1,9 @@
 statsbombpy==1.22.0
 pandas==3.1.2
 requests==2.34.2
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4
 langchain-core==1.9.2
 langchain-classic==1.1.0
 langchain-ollama==1.2.0
