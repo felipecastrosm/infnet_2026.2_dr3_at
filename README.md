@@ -107,6 +107,7 @@ Cada sessão tem o seu próprio histórico de mensagens, enviado ao prompt pelo 
 │       └── routes.py    # endpoints da API
 ├── tests/               # testes automatizados
 ├── docs/evidencias/     # resultados dos casos de uso e dos testes
+├── docs/capturas/       # telas da interface e da documentação da API
 ├── .env.example
 └── requirements.txt
 ```
@@ -324,6 +325,18 @@ curl -X POST http://127.0.0.1:8000/player_profile \
 - **Jogadores:** perfil com as principais estatísticas, análise do LLM, eventos do jogador, ranking em gráfico de barras e tabela interativa com todos os jogadores.
 - **Comparação:** dois jogadores lado a lado, com gráfico, tabela e quem leva vantagem em cada estatística.
 - **Agente:** chat com o agente ReAct, memória da conversa e exibição das etapas de raciocínio.
+
+| Resumo e eventos | Narração |
+|---|---|
+| ![Resumo e eventos](docs/capturas/01_resumo_e_eventos.png) | ![Narração](docs/capturas/02_narracao.png) |
+
+| Jogadores | Comparação |
+|---|---|
+| ![Jogadores](docs/capturas/03_jogadores.png) | ![Comparação](docs/capturas/04_comparacao.png) |
+
+| Agente | Documentação da API (/docs) |
+|---|---|
+| ![Agente](docs/capturas/05_agente.png) | ![Documentação da API](docs/capturas/06_api_docs.png) |
 
 ## Casos de uso testados
 
