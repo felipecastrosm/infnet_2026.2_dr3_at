@@ -260,18 +260,19 @@ def agent_tab(match_id: int) -> None:
         st.session_state.messages = {}
         st.rerun()
 
+    history = st.container()
     for message in messages:
-        with st.chat_message(message["role"]):
+        with history.chat_message(message["role"]):
             st.markdown(message["content"])
             if message.get("reply"):
                 render_steps(message["reply"])
 
     if question := st.chat_input("Pergunte sobre a partida"):
         messages.append({"role": "user", "content": question})
-        with st.chat_message("user"):
+        with history.chat_message("user"):
             st.markdown(question)
 
-        with st.chat_message("assistant"):
+        with history.chat_message("assistant"):
             with st.spinner("Raciocinando e consultando as ferramentas"):
                 try:
                     reply = agent.ask(question, st.session_state.session_id)
